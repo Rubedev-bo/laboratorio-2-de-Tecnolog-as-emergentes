@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+<!-- Elemento raíz del documento HTML con especificación del idioma español -->
+<head>
+    <!-- Sección de metadatos y recursos del documento -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres como UTF-8 para soporte de caracteres especiales -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configuración de la vista para dispositivos móviles, crucial para el diseño responsive -->
+    <link rel="stylesheet" href="EJ003_KANTUTA_COPA_RUBEN_ANGEL.css">
+    <!-- Enlace al archivo CSS externo para los estilos de la página -->
+    <title>Laboratorio 2</title>
+    <!-- Título de la página que aparece en la pestaña del navegador -->
+</head>
+<body>
+    <!-- Inicio del banner principal -->
+    <header class="vetbanner">
+        <!-- Contenedor del banner con logo, título y elementos decorativos -->
+        <div class="vetbanner__container">
+            <img src="img/sinfondo.png" alt="logo" class="vetbanner__logo">
+            <!-- Logo principal de la veterinaria -->
+            <h1 class="vetbanner__title">Veterinaria Huellitas</h1>
+            <!-- Título principal de la clínica -->
+            <i class="vetbanner__phrase">"Yo te cuido, tu me cuidas..."</i>
+            <!-- Eslogan de la veterinaria -->
+            <img src="img/vet_sinfondo.png" class="vetbanner__dog-image" alt="Perrito doctor">
+            <!-- Imagen decorativa de un perro doctor -->
+        </div>
+    </header>
+    <!-- Barra de navegación principal -->
+    <nav class="navbar">
+        <!-- Lista de navegación con enlaces internos -->
+        <ul class="navbar__list">
+            <li class="navbar__element"><a href="#servicio">Servicios </a></li>
+            <li class="navbar__element"><a href="#mascotas">Mascotas</a></li>
+            <li class="navbar__element"><a href="#contacto">Contacto</a></li>
+            <!-- Enlaces de navegación interna usando anclas (#) -->
+        </ul>
+    </nav>
+
+    <!-- Contenedor principal del contenido -->
+    <main class="container">
+        <!-- Sección de bienvenida -->
+        <section class="inicio">
+            <h2 class="inicio__title">Bienvenido a Huellitas</h2>
+            <!-- Párrafo de introducción que describe la clínica -->
+            <p class="inicio__sentence">Somos una clínica veterinaria dedicada a proporcionar atención médica de calidad para tus mascotas. Con profesionales capacitados y equipamiento moderno, garantizamos el mejor cuidado para tu compañero felino, canino y otras mascotas.</p>
+        </section>
+        <!-- Sección de servicios con grid layout -->
+        <section id="servicio">
+            <h2 class="servicio__title">Nuestros Servicios</h2>
+            <!-- Contenedor grid para los servicios -->
+            <div class="servicio__container">
+                <!-- Tarjeta de servicio: Consulta General -->
+                <div class="servicio__item">
+                    <h3>Consulta General</h3>
+                    <p>Revisión completa de salud, diagnóstico y asesoramiento veterinario para tu mascota.</p>
+                </div>
+                
+                <!-- Tarjeta de servicio: Vacunación -->
+                <div class="servicio__item">
+                    <h3>Vacunación</h3>
+                    <p>Programas de vacunación completos para proteger a tu mascota contra enfermedades.</p>
+                </div>
+                
+                <!-- Tarjeta de servicio: Cirugía -->
+                <div class="servicio__item">
+                    <h3>Cirugía</h3>
+                    <p>Procedimientos quirúrgicos con tecnología moderna y anestesia segura.</p>
+                </div>
+                
+                <!-- Tarjeta de servicio: Limpieza Dental -->
+                <div class="servicio__item">
+                    <h3>Limpieza Dental</h3>
+                    <p>Higiene dental profesional para mantener la salud bucal de tu mascota.</p>
+                </div>
+                
+                <!-- Tarjeta de servicio: Peluquería -->
+                <div class="servicio__item">
+                    <h3>Peluquería</h3>
+                    <p>Baño, corte y cuidado estético para mantener a tu mascota bonita y saludable.</p>
+                </div>
+                
+                <!-- Tarjeta de servicio: Emergencias -->
+                <div class="servicio__item">
+                    <h3>Emergencias 24/7</h3>
+                    <p>Atención de emergencia disponible en todo momento para situaciones urgentes.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Sección de galería de mascotas con grid layout -->
+        <section id="mascotas">
+            <h2 class="mascotas__title">Mascotas</h2>
+            <!-- Contenedor grid para las imágenes de mascotas -->
+            <div>
+                <!-- Imágenes de mascotas en grid -->
+                <img src="img/gato.jpg" alt="Gato paciente de la veterinaria">
+                <img src="img/gaturro.jpg" alt="Gato being atendido">
+                <img src="img/huski.jpg" alt="Perro husky en consulta">
+                <img src="img/perro.jpg" alt="Perro en revisión">
+            </div>
+        </section>
+
+        <!-- Sección de información de contacto -->
+        <section id="contacto">
+            <h2 class="contacto__title">Contactanos</h2>
+            <!-- Grid de información de contacto -->
+            <div class="contacto__info">
+                <!-- Tarjeta de ubicación -->
+                <div class="contacto__info-item">
+                    <h3>📍 Ubicación</h3>
+                    <p>Calle Eduardo Vargas #3467<br>La Paz, Lp 783444<br>Bolivia</p>
+                </div>
+                
+                <!-- Tarjeta de teléfonos de contacto -->
+                <div class="contacto__info-item">
+                    <h3>📞 Teléfono</h3>
+                    <p>+591 (2) 69432145<br>+591 70324556<br>Emergencias: 24/7</p>
+                </div>
+                
+                <!-- Tarjeta de horarios de atención -->
+                <div class="contacto__info-item">
+                    <h3>🕒 Horario</h3>
+                    <p>Lunes a Viernes: 8:00 - 18:00<br>Sábados: 9:00 - 14:00<br>Domingos: Cerrado</p>
+                </div>
+                
+                <!-- Tarjeta de correos electrónicos -->
+                <div class="contacto__info-item">
+                    <h3>📧 Correo</h3>
+                    <p>info@huellitas.com<br>emerge@huellitas.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con información de derechos de autor -->
+    <footer>
+        <h2>Kantuta Copa Ruben Angel @ copryrigth 2025 - 2030</h2>
+    </footer>
+</body>
+</html>

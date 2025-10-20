@@ -1,0 +1,29 @@
+*{/*esto es una notacion que selecciona a todos los objetos o un selecto global*/
+	/*esto son las propiedades de reseteo del codigo css para restablecer las propiedades de la pagina web*/
+	margin: 0;/*define el margen de la caja*/
+	padding: 0;/*define el relleno de la caja*/
+	box-sizing: border-box;/*esta propiedad hace que no se sobre pase del valor que predefinimos tanto en ango como alto y evita que los elementos crezcan mas de lo referenciado */
+}
+
+#menu{/*selecciona el elemeto con el id:menu*/
+	font-family: Arial;/*esta propiedad de texto define el tipo de letra que usara la web o el elemento seleccionado*/
+	margin: 20px;
+}
+#menu p{/*seleciona a todo p que sea hijo directo de un objeto con la clase menu*/
+	display: block;/*el display define como se mostrara los elementos en pantalla */
+	padding: 3px;/*define el relleno de la caja*/
+	width: 160px;/*define el ancho de la caja*/
+	background-color: #f7f8e8;/*define el el color de fondo de la caja*/
+	border-bottom: 1px solid #eeeeee;/*define el borde inferior  de la caja, tanto su tamaño, estilo y color*/
+	text-align: center;/*posiciona el texto que este en los elementos de tal forma que siempre este en el centro de la caja*/
+	margin-right: 50%;/*define el cuanto se separan los elementos hacia la derecha */
+}
+
+#menu a:link, #menu a:visited{/* esto seleciona psudoclases como link, que se refiere a un enlace no visitado y la psudoclase visited que nos dice como se vera un enlace cuando ya este visitado */
+	color: #ff0000;/*el Color define que color tendra el texto, puede ser expresado en RGB, hexadecimal,HSL,etc*/
+	text-decoration: none;/*esta propiedad define como se ve el texto de un enlace por defecto tiene una linea baja y color azul, con esta propiedad puedes cambiar las linea baja o quitarla por completo*/
+}
+#menu p:hover{/*esto selecciona a los p que esten dentro de un objeto con la clase menu en otras palabras que sea  hijo directo con la pseudo clase hover, que identifica como se comportara el p cuando el mouse este arriba del elemento*/
+	background-color: #369;/*define el el color de fondo de la caja*/
+	color: #ffffff;/*el Color define que color tendra el texto, puede ser expresado en RGB, hexadecimal,HSL,etc*/
+}

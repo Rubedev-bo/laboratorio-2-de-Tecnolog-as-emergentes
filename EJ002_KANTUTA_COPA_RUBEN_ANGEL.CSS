@@ -1,0 +1,29 @@
+#menuhorizontal{/*esto es una notacion que selecciona al objeto con el identificador menuhorizontal*/
+	/*esto son las propiedades de reseteo del codigo css para restablecer las propiedades de la pagina web*/
+	margin: 0;/*define el margen de la caja*/
+	padding: 0;/*define el relleno de la caja*/
+	list-style-type: none;/*quita los adornos los puntos de la lista*/
+}
+
+#menuhorizontal{/*selecciona el elemeto con el id:menuhorizontal*/
+	font-family: Arial;/*esta propiedad de texto define el tipo de letra que usara la web o el elemento seleccionado*/
+	margin: 20px;/*define el margen de la caja*/
+}
+#menu a{/*seleciona a todo a que sea hijo directo de un objeto con la clase menuhorizontal*/
+	width: 100px;/*define el ancho de la caja*/
+	text-decoration: none;/*esta propiedad define como se ve el texto de un enlace por defecto tiene una linea baja y color azul, con esta propiedad puedes cambiar las linea baja o quitarla por completo*/
+	text-align: center;/*posiciona el texto que este en los elementos de tal forma que siempre este en el centro de la caja*/
+	color: #ff0000;/*el Color define que color tendra el texto, puede ser expresado en RGB, hexadecimal,HSL,etc*/
+	background-color: #f7f8e8;/*define el el color de fondo de la caja*/
+	padding: 3px 5px;/*define el relleno de la caja*/
+	display: block;/*el display define como se mostrara los elementos en pantalla */
+	border-right: 1px solid blue;/*define el borde inferior  de la caja, tanto su tamaño, estilo y color*/
+}	
+
+#menuhorizontal{/*selecciona el elemeto con el id:menuhorizontal*/
+	float:left;/*hace que el elemento este flotando hacia la izquierda*/
+}
+
+#menuhorizontal a:hover{/*esto selecciona a los a que esten dentro de un objeto con la clase menuhorizontal en otras palabras que sea  hijo directo con la pseudo clase hover, que identifica como se comportara el a cuando el mouse este arriba del elemento*/
+	background-color: #336699;/*define el el color de fondo de la caja*/
+}

@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary-color: #4488ee;
+    --primary-light: #86b4ff;
+    --primary-dark: #1a2847;
+    --secondary-color: #ff6b6b;
+    --text-color: #333;
+    --light-bg: #f8fbff;
+    --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+    --gradient-dark: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+	scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+/*INICIO DEL BANNER*/
+.vetbanner__container {
+    background: var(--gradient-primary);
+    min-height: 60vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.vetbanner__logo {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    width: 150px;
+    height: 150px;
+    transition: var(--transition);
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+}
+
+.vetbanner__dog-image {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    width: 200px;
+    height: 300px;
+    transition: var(--transition);
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+}
+
+.vetbanner__title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin: 0 auto;
+    color: var(--primary-dark);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    font-weight: 800;
+}
+
+.vetbanner__phrase {
+    display: block;
+    text-align: center;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    margin: 1rem auto 0;
+    color: var(--primary-dark);
+    font-style: italic;
+    opacity: 0.9;
+}
+/*FIN DEL BANNER*/
+
+/*INICIO DEL MENU DE NAVEGACIÓN*/
+.navbar__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background: var(--gradient-dark);
+    padding: 0.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.navbar__list li {
+    list-style: none;
+    padding: 1rem 2rem;
+    margin: 0 0.5rem;
+}
+
+.navbar__list a {
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    position: relative;
+    transition: var(--transition);
+    font-weight: 500;
+}
+
+.navbar__list a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--secondary-color);
+    transition: var(--transition);
+}
+
+.navbar__list a:hover::after {
+    width: 100%;
+}
+
+.navbar__list a:hover {
+    color: var(--secondary-color);
+}
+
+/*FIN DEL MENU DE NAVEGACIÓN*/
+
+/* Estilos generales de secciones */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1rem;
+}
+
+section {
+    margin: 2rem 0;
+    padding: 2rem 0;
+}
+
+section h2 {
+    color: var(--primary-dark);
+    font-size: 2.5em;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: var(--gradient-primary);
+    border-radius: 2px;
+}
+
+/* Sección de Inicio */
+.inicio {
+    padding: 4rem 1rem;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.inicio__sentence {
+    text-align: center;
+    color: var(--text-color);
+    font-size: 1.2em;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+/* Sección de Servicios */
+.servicio__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 1rem;
+}
+
+.servicio__item {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    text-align: center;
+}
+
+.servicio__item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.servicio__item h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.servicio__item p {
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Sección de Mascotas */
+#mascotas {
+    background: var(--light-bg);
+    padding: 4rem 1rem;
+}
+
+#mascotas > div {
+    display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-rows: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+#mascotas img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+#mascotas img:hover {
+    transform: scale(1.03);
+}
+
+/* Sección de Contacto */
+.contacto__info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.contacto__info-item {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.contacto__info-item:hover {
+    transform: translateY(-5px);
+}
+
+.contacto__info-item h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.contacto__info-item p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background: var(--gradient-dark);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+}
+
+footer h2 {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Media Queries para Responsividad */
+@media (max-width: 768px) {
+    .vetbanner__title {
+        padding: 0 1rem;
+    }
+    
+    .vetbanner__logo {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .vetbanner__dog-image {
+        width: 150px;
+        height: 225px;
+    }
+    
+    .navbar__list {
+        padding: 0.5rem;
+    }
+    
+    .navbar__list li {
+        padding: 0.5rem 1rem;
+    }
+    
+    .container {
+        padding: 2rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .vetbanner__dog-image {
+        display: none;
+    }
+    
+    .navbar__list {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .navbar__list li {
+        margin: 0.5rem 0;
+    }
+    
+    .contacto__info-item {
+        padding: 1.5rem;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+
+/* 
+max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px; */
+
+/*FIN DEL SECCION "INICIO"*/
